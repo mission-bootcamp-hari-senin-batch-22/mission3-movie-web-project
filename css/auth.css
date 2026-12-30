@@ -21,11 +21,11 @@
 }
 
 .auth-page--login {
-  background-image: url('../assets/images/bg-cinema-login.svg');
+  background-image: url('../assets/images/login-bg.jpg');
 }
 
 .auth-page--register {
-  background-image: url('../assets/images/bg-cinema-register.svg');
+  background-image: url('../assets/images/register-bg.jpg');
 }
 
 .auth-card {
