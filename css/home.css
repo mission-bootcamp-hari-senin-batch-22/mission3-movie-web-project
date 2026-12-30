@@ -108,6 +108,7 @@
   margin: 0 auto;
   padding: 20px 0 20px var(--page-px);
   position: relative;
+  scroll-margin-top: var(--navbar-height);
 }
 
 .catalog__title {
@@ -351,5 +352,91 @@
   .movie-card__hover-genres {
     font-size: var(--fs-caption);
     color: var(--text-light-secondary);
+  }
+}
+
+/* Scroll-Driven Animations — Tablet & Above Only (Pure CSS) */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    @keyframes scroll-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    @keyframes hero-depth {
+      from {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      to {
+        opacity: 0.35;
+        transform: translateY(-48px);
+      }
+    }
+
+    .navbar::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: linear-gradient(
+        90deg,
+        var(--color-primary-100) 0%,
+        var(--color-accent-orange) 100%
+      );
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: scroll-progress linear both;
+      animation-timeline: scroll(root block);
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      animation: hero-depth linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 460px;
+    }
+  }
+
+  @supports (animation-timeline: view()) {
+    @keyframes catalog-reveal {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes catalog-title-slide {
+      from {
+        opacity: 0;
+        transform: translateX(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .catalog {
+      animation: catalog-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+
+    .catalog__title {
+      animation: catalog-title-slide linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
   }
 }

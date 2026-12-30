@@ -356,17 +356,40 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
+  scroll-target-group: auto;
 }
 
 .navbar__link {
+  position: relative;
   font-size: var(--fs-body-lg);
   font-weight: 500;
   color: var(--text-light-primary);
-  transition: color var(--transition-fast);
+  padding-block: 6px;
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.navbar__link:hover {
-  color: var(--text-light-secondary);
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-orange);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.navbar__link:hover,
+.navbar__link:target-current {
+  color: var(--color-accent-orange);
+}
+
+.navbar__link:hover::after,
+.navbar__link:target-current::after {
+  transform: scaleX(1);
 }
 
 /* Profile Dropdown (CSS-only via <details>) */
@@ -467,6 +490,14 @@ body {
   gap: 12px;
 }
 
+.footer__brand .brand-logo {
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.footer__brand .brand-logo:hover {
+  color: var(--color-accent-orange);
+}
+
 .footer__copyright {
   font-size: var(--fs-caption);
   color: var(--text-light-secondary);
@@ -487,6 +518,11 @@ body {
   font-size: var(--fs-h6);
   font-weight: 700;
   color: var(--text-light-primary);
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.footer__accordion-trigger:hover {
+  color: var(--color-accent-orange);
 }
 
 .footer__accordion-arrow {
@@ -509,11 +545,11 @@ body {
 .footer__link {
   font-size: var(--fs-body-md);
   color: var(--text-light-secondary);
-  transition: color var(--transition-fast);
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .footer__link:hover {
-  color: var(--text-light-primary);
+  color: var(--color-accent-orange);
 }
 
 /* Desktop Footer Columns */
