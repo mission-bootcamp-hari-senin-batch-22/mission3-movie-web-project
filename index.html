@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — CHILL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Londrina+Solid&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <div class="navbar__left">
+        <a href="index.html" class="brand-logo navbar__brand" aria-label="CHILL Beranda">
+          <svg class="brand-logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5 9C5 7.34315 6.34315 6 8 6H24C25.6569 6 27 7.34315 27 9V24C27 25.6569 25.6569 27 24 27H8C6.34315 27 5 25.6569 5 24V9Z" fill="currentColor"/>
+            <path d="M5 11H27" stroke="#181A1C" stroke-width="2"/>
+            <path d="M10 6L13 11M16 6L19 11M22 6L25 11" stroke="#181A1C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M13 15.5L20.5 19.5L13 23.5V15.5Z" fill="#181A1C"/>
+          </svg>
+          <span class="brand-logo__text">CHILL</span>
+        </a>
+
+        <nav class="navbar__links" aria-label="Navigasi Utama">
+          <a href="#top-rating" class="navbar__link">Series</a>
+          <a href="#trending" class="navbar__link">Film</a>
+          <a href="#melanjutkan" class="navbar__link">Daftar Saya</a>
+        </nav>
+      </div>
+
+      <details class="profile-menu">
+        <summary class="profile-menu__trigger" aria-label="Menu Profil">
+          <img src="assets/images/avatar-user.svg" alt="Avatar Pengguna" class="profile-menu__avatar">
+          <svg class="profile-menu__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </summary>
+        <ul class="profile-menu__dropdown">
+          <li>
+            <a href="#" class="profile-menu__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+              </svg>
+              <span>Profil Saya</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="profile-menu__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              <span>Ubah Premium</span>
+            </a>
+          </li>
+          <li>
+            <a href="login.html" class="profile-menu__item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                <polyline points="16 17 21 12 16 7"/>
+                <line x1="21" y1="12" x2="9" y2="12"/>
+              </svg>
+              <span>Keluar</span>
+            </a>
+          </li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">Duty After School</h1>
+          <p class="hero__synopsis">
+            Sebuah benda tak dikenal mengambil alih dunia. Dalam keputusasaan, Departemen Pertahanan mulai merekrut lebih banyak tentara, termasuk siswa sekolah menengah. Mereka pun segera menjadi pejuang garis depan dalam perang.
+          </p>
+          <div class="hero__actions">
+            <a href="#melanjutkan" class="btn btn--primary">Mulai</a>
+            <a href="#top-rating" class="btn btn--secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="16" x2="12" y2="12"/>
+                <line x1="12" y1="8" x2="12.01" y2="8"/>
+              </svg>
+              <span>Selengkapnya</span>
+            </a>
+            <span class="badge--age">18+</span>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn--circle" aria-label="Bisukan atau aktifkan suara">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- 1. Melanjutkan Tonton Film -->
+    <section id="melanjutkan" class="catalog" aria-labelledby="cat-continue">
+      <h2 id="cat-continue" class="catalog__title">Melanjutkan Tonton Film</h2>
+      <div class="catalog__carousel">
+        <a href="#cont-1" class="btn btn--circle catalog__arrow catalog__arrow--prev" aria-label="Geser ke kiri">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </a>
+        <div class="catalog__track">
+          <article id="cont-1" class="movie-card movie-card--landscape">
+            <img src="assets/images/landscape-dont-look-up.svg" alt="Don't Look Up" class="movie-card__img">
+            <div class="movie-card__landscape-overlay">
+              <h3 class="movie-card__landscape-title">Don't Look Up</h3>
+              <span class="movie-card__rating">
+                <svg class="movie-card__star" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                4.5/5
+              </span>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--landscape">
+            <img src="assets/images/landscape-all-of-us-are-dead.svg" alt="All of Us Are Dead" class="movie-card__img">
+            <div class="movie-card__landscape-overlay">
+              <h3 class="movie-card__landscape-title">All of Us Are Dead</h3>
+              <span class="movie-card__rating">
+                <svg class="movie-card__star" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                4.2/5
+              </span>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--landscape">
+            <img src="assets/images/landscape-blue-lock.svg" alt="Blue Lock" class="movie-card__img">
+            <div class="movie-card__landscape-overlay">
+              <h3 class="movie-card__landscape-title">Blue Lock</h3>
+              <span class="movie-card__rating">
+                <svg class="movie-card__star" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                4.6/5
+              </span>
+            </div>
+          </article>
+
+          <article id="cont-4" class="movie-card movie-card--landscape">
+            <img src="assets/images/landscape-otto.svg" alt="A Man Called Otto" class="movie-card__img">
+            <div class="movie-card__landscape-overlay">
+              <h3 class="movie-card__landscape-title">A Man Called Otto</h3>
+              <span class="movie-card__rating">
+                <svg class="movie-card__star" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                4.4/5
+              </span>
+            </div>
+          </article>
+        </div>
+        <a href="#cont-4" class="btn btn--circle catalog__arrow catalog__arrow--next" aria-label="Geser ke kanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Top Rating Film dan Series Hari ini -->
+    <section id="top-rating" class="catalog" aria-labelledby="cat-top-rating">
+      <h2 id="cat-top-rating" class="catalog__title">Top Rating Film dan Series Hari ini</h2>
+      <div class="catalog__carousel">
+        <a href="#top-1" class="btn btn--circle catalog__arrow catalog__arrow--prev" aria-label="Geser ke kiri">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </a>
+        <div class="catalog__track">
+          <article id="top-1" class="movie-card movie-card--portrait">
+            <span class="badge--new movie-card__badge-new">Episode Baru</span>
+            <img src="assets/images/poster-suzume.svg" alt="Suzume" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 2m</span></div>
+              <div class="movie-card__hover-genres">Anime • Fantasi • Petualangan</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <img src="assets/images/poster-jurassic-world.svg" alt="Jurassic World Dominion" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 27m</span></div>
+              <div class="movie-card__hover-genres">Aksi • Petualangan • Sci-Fi</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <img src="assets/images/poster-sonic-2.svg" alt="Sonic the Hedgehog 2" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">SU</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 2m</span></div>
+              <div class="movie-card__hover-genres">Aksi • Komedi • Anak-anak</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--new movie-card__badge-new">Episode Baru</span>
+            <img src="assets/images/poster-all-of-us-are-dead.svg" alt="All of Us Are Dead" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">18+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>12 Episode</span></div>
+              <div class="movie-card__hover-genres">KDrama • Horor • Thriller</div>
+            </div>
+          </article>
+
+          <article id="top-5" class="movie-card movie-card--portrait">
+            <img src="assets/images/poster-big-hero-6.svg" alt="Big Hero 6" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">SU</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>1j 42m</span></div>
+              <div class="movie-card__hover-genres">Animasi • Aksi • Komedi</div>
+            </div>
+          </article>
+        </div>
+        <a href="#top-5" class="btn btn--circle catalog__arrow catalog__arrow--next" aria-label="Geser ke kanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Film Trending -->
+    <section id="trending" class="catalog" aria-labelledby="cat-trending">
+      <h2 id="cat-trending" class="catalog__title">Film Trending</h2>
+      <div class="catalog__carousel">
+        <a href="#trend-1" class="btn btn--circle catalog__arrow catalog__arrow--prev" aria-label="Geser ke kiri">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </a>
+        <div class="catalog__track">
+          <article id="trend-1" class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-tomorrow-war.svg" alt="The Tomorrow War" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 18m</span></div>
+              <div class="movie-card__hover-genres">Aksi • Sci-Fi • Perang</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-ant-man.svg" alt="Ant-Man: Quantumania" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 4m</span></div>
+              <div class="movie-card__hover-genres">Aksi • Petualangan • Sci-Fi</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-guardians-3.svg" alt="Guardians of the Galaxy Vol. 3" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 30m</span></div>
+              <div class="movie-card__hover-genres">Aksi • Komedi • Sci-Fi</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-otto.svg" alt="A Man Called Otto" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 6m</span></div>
+              <div class="movie-card__hover-genres">Drama • Komedi</div>
+            </div>
+          </article>
+
+          <article id="trend-5" class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-little-mermaid.svg" alt="The Little Mermaid" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">SU</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 15m</span></div>
+              <div class="movie-card__hover-genres">Fantasi • Romantis • Musikal</div>
+            </div>
+          </article>
+        </div>
+        <a href="#trend-5" class="btn btn--circle catalog__arrow catalog__arrow--next" aria-label="Geser ke kanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Rilis Baru -->
+    <section id="rilis-baru" class="catalog" aria-labelledby="cat-new-release">
+      <h2 id="cat-new-release" class="catalog__title">Rilis Baru</h2>
+      <div class="catalog__carousel">
+        <a href="#new-1" class="btn btn--circle catalog__arrow catalog__arrow--prev" aria-label="Geser ke kiri">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </a>
+        <div class="catalog__track">
+          <article id="new-1" class="movie-card movie-card--portrait">
+            <span class="badge--top10 movie-card__badge-top10">Top<br>10</span>
+            <img src="assets/images/poster-little-mermaid.svg" alt="The Little Mermaid" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">SU</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>2j 15m</span></div>
+              <div class="movie-card__hover-genres">Fantasi • Romantis</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--new movie-card__badge-new">Episode Baru</span>
+            <img src="assets/images/poster-duty-after-school.svg" alt="Duty After School" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">18+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>10 Episode</span></div>
+              <div class="movie-card__hover-genres">KDrama • Sci-Fi • Thriller</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <img src="assets/images/poster-big-hero-6.svg" alt="Big Hero 6" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">SU</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>1j 42m</span></div>
+              <div class="movie-card__hover-genres">Animasi • Aksi • Komedi</div>
+            </div>
+          </article>
+
+          <article class="movie-card movie-card--portrait">
+            <span class="badge--new movie-card__badge-new">Episode Baru</span>
+            <img src="assets/images/poster-all-of-us-are-dead.svg" alt="All of Us Are Dead" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">18+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>12 Episode</span></div>
+              <div class="movie-card__hover-genres">KDrama • Horor • Thriller</div>
+            </div>
+          </article>
+
+          <article id="new-5" class="movie-card movie-card--portrait">
+            <img src="assets/images/poster-missing.svg" alt="Missing" class="movie-card__img">
+            <div class="movie-card__hover-panel">
+              <div class="movie-card__hover-actions">
+                <div class="movie-card__hover-left">
+                  <span class="movie-card__play-btn" aria-hidden="true">▶</span>
+                  <span class="movie-card__add-btn" aria-hidden="true">+</span>
+                </div>
+                <span class="badge--age">13+</span>
+              </div>
+              <div class="movie-card__hover-meta"><span>1j 51m</span></div>
+              <div class="movie-card__hover-genres">Kejahatan • Thriller</div>
+            </div>
+          </article>
+        </div>
+        <a href="#new-5" class="btn btn--circle catalog__arrow catalog__arrow--next" aria-label="Geser ke kanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="brand-logo brand-logo--lg" aria-label="CHILL">
+          <svg class="brand-logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5 9C5 7.34315 6.34315 6 8 6H24C25.6569 6 27 7.34315 27 9V24C27 25.6569 25.6569 27 24 27H8C6.34315 27 5 25.6569 5 24V9Z" fill="currentColor"/>
+            <path d="M5 11H27" stroke="#181A1C" stroke-width="2"/>
+            <path d="M10 6L13 11M16 6L19 11M22 6L25 11" stroke="#181A1C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M13 15.5L20.5 19.5L13 23.5V15.5Z" fill="#181A1C"/>
+          </svg>
+          <span class="brand-logo__text">CHILL</span>
+        </a>
+        <p class="footer__copyright">@2023 Chill All Rights Reserved.</p>
+      </div>
+
+      <!-- Mobile Accordion -->
+      <div class="footer__mobile-nav">
+        <details class="footer__accordion">
+          <summary class="footer__accordion-trigger">
+            <span>Genre</span>
+            <svg class="footer__accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </summary>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">Aksi</a></li>
+            <li><a href="#" class="footer__link">Anak-anak</a></li>
+            <li><a href="#" class="footer__link">Anime</a></li>
+            <li><a href="#" class="footer__link">Britania</a></li>
+            <li><a href="#" class="footer__link">Drama</a></li>
+            <li><a href="#" class="footer__link">Fantasi Ilmiah &amp; Fantasi</a></li>
+            <li><a href="#" class="footer__link">Kejahatan</a></li>
+            <li><a href="#" class="footer__link">KDrama</a></li>
+            <li><a href="#" class="footer__link">Komedi</a></li>
+            <li><a href="#" class="footer__link">Petualangan</a></li>
+            <li><a href="#" class="footer__link">Perang</a></li>
+            <li><a href="#" class="footer__link">Romantis</a></li>
+            <li><a href="#" class="footer__link">Sains &amp; Alam</a></li>
+            <li><a href="#" class="footer__link">Thriller</a></li>
+          </ul>
+        </details>
+
+        <details class="footer__accordion">
+          <summary class="footer__accordion-trigger">
+            <span>Bantuan</span>
+            <svg class="footer__accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </summary>
+          <ul class="footer__list">
+            <li><a href="#" class="footer__link">FAQ</a></li>
+            <li><a href="#" class="footer__link">Kontak Kami</a></li>
+            <li><a href="#" class="footer__link">Privasi</a></li>
+            <li><a href="#" class="footer__link">Syarat &amp; Ketentuan</a></li>
+          </ul>
+        </details>
+      </div>
+
+      <!-- Desktop Columns -->
+      <div class="footer__desktop-genre">
+        <h3 class="footer__heading">Genre</h3>
+        <ul class="footer__genre-grid">
+          <li><a href="#" class="footer__link">Aksi</a></li>
+          <li><a href="#" class="footer__link">Drama</a></li>
+          <li><a href="#" class="footer__link">Komedi</a></li>
+          <li><a href="#" class="footer__link">Sains &amp; Alam</a></li>
+          <li><a href="#" class="footer__link">Anak-anak</a></li>
+          <li><a href="#" class="footer__link">Fantasi Ilmiah &amp; Fantasi</a></li>
+          <li><a href="#" class="footer__link">Petualangan</a></li>
+          <li><a href="#" class="footer__link">Thriller</a></li>
+          <li><a href="#" class="footer__link">Anime</a></li>
+          <li><a href="#" class="footer__link">Kejahatan</a></li>
+          <li><a href="#" class="footer__link">Perang</a></li>
+          <li><a href="#" class="footer__link">Britania</a></li>
+          <li><a href="#" class="footer__link">KDrama</a></li>
+          <li><a href="#" class="footer__link">Romantis</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__desktop-help">
+        <h3 class="footer__heading">Bantuan</h3>
+        <ul class="footer__help-list">
+          <li><a href="#" class="footer__link">FAQ</a></li>
+          <li><a href="#" class="footer__link">Kontak Kami</a></li>
+          <li><a href="#" class="footer__link">Privasi</a></li>
+          <li><a href="#" class="footer__link">Syarat &amp; Ketentuan</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

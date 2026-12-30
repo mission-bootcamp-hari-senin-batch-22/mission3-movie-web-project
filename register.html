@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar — CHILL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Londrina+Solid&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth-page auth-page--register">
+    <section class="auth-card" aria-labelledby="register-title">
+      <header class="auth-card__header">
+        <a href="index.html" class="brand-logo brand-logo--lg" aria-label="CHILL Beranda">
+          <svg class="brand-logo__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M5 9C5 7.34315 6.34315 6 8 6H24C25.6569 6 27 7.34315 27 9V24C27 25.6569 25.6569 27 24 27H8C6.34315 27 5 25.6569 5 24V9Z" fill="currentColor"/>
+            <path d="M5 11H27" stroke="#181A1C" stroke-width="2"/>
+            <path d="M10 6L13 11M16 6L19 11M22 6L25 11" stroke="#181A1C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M13 15.5L20.5 19.5L13 23.5V15.5Z" fill="#181A1C"/>
+          </svg>
+          <span class="brand-logo__text">CHILL</span>
+        </a>
+        <div class="auth-card__titles">
+          <h1 id="register-title" class="auth-card__title">Daftar</h1>
+          <p class="auth-card__subtitle">Selamat datang!</p>
+        </div>
+      </header>
+
+      <form class="auth-card__form" action="index.html" method="get">
+        <div class="form-group">
+          <label for="register-username" class="form-label">Username</label>
+          <input
+            type="text"
+            id="register-username"
+            name="username"
+            class="form-input"
+            placeholder="Masukkan username"
+            autocomplete="username"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-password" class="form-label">Kata Sandi</label>
+          <div class="form-input-wrapper">
+            <input
+              type="password"
+              id="register-password"
+              name="password"
+              class="form-input form-input--has-icon"
+              placeholder="Masukkan kata sandi"
+              autocomplete="new-password"
+              required
+            >
+            <span class="form-input__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="register-confirm-password" class="form-label">Konfirmasi Kata Sandi</label>
+          <div class="form-input-wrapper">
+            <input
+              type="password"
+              id="register-confirm-password"
+              name="confirm_password"
+              class="form-input form-input--has-icon"
+              placeholder="Masukkan kata sandi"
+              autocomplete="new-password"
+              required
+            >
+            <span class="form-input__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/>
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="auth-card__links">
+          <span>
+            Sudah punya akun?
+            <a href="login.html" class="auth-card__link-strong">Masuk</a>
+          </span>
+        </div>
+
+        <div class="auth-card__actions">
+          <button type="submit" class="btn btn--auth">Daftar</button>
+          <span class="auth-card__divider">Atau</span>
+          <a href="index.html" class="btn btn--google">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.585-5.17 3.585-8.97z"/>
+              <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96h-3.98v3.14C3.515 21.3 7.565 24 12.255 24z"/>
+              <path fill="#FBBC05" d="M5.535 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62h-3.98C.565 8.59 0 10.74 0 12s.565 3.41 1.555 5.38l3.98-3.14z"/>
+              <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0 7.565 0 3.515 2.7 1.555 6.62l3.98 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span>Daftar dengan Google</span>
+          </a>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
