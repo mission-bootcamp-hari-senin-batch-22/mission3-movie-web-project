@@ -503,6 +503,10 @@ body {
   color: var(--text-light-secondary);
 }
 
+.footer__copyright small {
+  font-size: inherit;
+}
+
 /* Mobile Accordion */
 .footer__mobile-nav {
   display: flex;
